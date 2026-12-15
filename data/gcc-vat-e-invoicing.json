@@ -1,0 +1,167 @@
+{
+  "name": "GCC VAT rates and e-invoicing timelines",
+  "description": "Standard VAT rate, VAT start dates and e-invoicing mandate dates for the six GCC countries, with official or primary sources.",
+  "compiled_by": "iFynx (https://ifynx.com)",
+  "license": "MIT",
+  "checked_at": "2026-12-15",
+  "note": "Engineering reference, not tax advice. Always confirm with the tax authority before relying on a date.",
+  "countries": [
+    {
+      "country": "Saudi Arabia",
+      "iso2": "SA",
+      "currency": "SAR",
+      "tax_authority": "Zakat, Tax and Customs Authority (ZATCA)",
+      "vat_in_force": true,
+      "vat_standard_rate": 15,
+      "vat_history": [
+        {
+          "rate": 5,
+          "from": "2018-01-01"
+        },
+        {
+          "rate": 15,
+          "from": "2020-07-01"
+        }
+      ],
+      "e_invoicing": {
+        "system": "FATOORA",
+        "phases": [
+          {
+            "phase": "Phase 1: generation",
+            "from": "2021-12-04",
+            "scope": "All VAT-registered taxpayers issue invoices electronically"
+          },
+          {
+            "phase": "Phase 2: integration",
+            "from": "2023-01-01",
+            "scope": "Rolled out in waves by revenue; taxpayers are notified by ZATCA at least 6 months before their wave"
+          }
+        ],
+        "format": "UBL 2.1 XML, XAdES signature, TLV QR code",
+        "code_in_this_repo": "zatca/ (npm @ifynx/zatca-phase2), python/, php/"
+      },
+      "sources": [
+        "https://zatca.gov.sa/en/E-Invoicing/Pages/default.aspx"
+      ]
+    },
+    {
+      "country": "United Arab Emirates",
+      "iso2": "AE",
+      "currency": "AED",
+      "tax_authority": "Federal Tax Authority (FTA); e-invoicing rules by the Ministry of Finance",
+      "vat_in_force": true,
+      "vat_standard_rate": 5,
+      "vat_history": [
+        {
+          "rate": 5,
+          "from": "2018-01-01"
+        }
+      ],
+      "e_invoicing": {
+        "system": "Peppol 5-corner model via Accredited Service Providers (ASPs)",
+        "phases": [
+          {
+            "phase": "Large businesses (revenue >= AED 50,000,000)",
+            "appoint_asp_by": "2026-10-30",
+            "mandatory_from": "2027-01-01",
+            "basis": "Ministerial Decision No. 244 of 2025 as amended by Ministerial Resolution No. 66 of 2026"
+          },
+          {
+            "phase": "Other businesses (revenue < AED 50,000,000)",
+            "appoint_asp_by": "2027-03-31",
+            "mandatory_from": "2027-07-01",
+            "basis": "Ministerial Decision No. 244 of 2025"
+          },
+          {
+            "phase": "Government entities",
+            "appoint_asp_by": "2027-03-31",
+            "mandatory_from": "2027-10-01",
+            "basis": "Ministerial Decision No. 244 of 2025"
+          }
+        ],
+        "format": "PINT AE (Peppol BIS Billing, UBL 2.1)",
+        "code_in_this_repo": "uae-pint-ae/ (npm @ifynx/uae-pint-ae), python/, php/"
+      },
+      "sources": [
+        "https://mof.gov.ae/wp-content/uploads/2025/09/Ministerial-Decision-No.-244-of-2025-on-the-Implementation-of-the-Electronic-Invoicing-System.pdf",
+        "https://mof.gov.ae/wp-content/uploads/2026/05/Ministerial-Resolution-No.-66-of-2026-Amending-Certain-Provisions-of-Ministerial-Resolution-No.-244-of-2025-Regarding-the-Implementation-of-the-Electronic-Invoicing-System-En-20260514.pdf"
+      ]
+    },
+    {
+      "country": "Bahrain",
+      "iso2": "BH",
+      "currency": "BHD",
+      "tax_authority": "National Bureau for Revenue (NBR)",
+      "vat_in_force": true,
+      "vat_standard_rate": 10,
+      "vat_history": [
+        {
+          "rate": 5,
+          "from": "2019-01-01"
+        },
+        {
+          "rate": 10,
+          "from": "2022-01-01"
+        }
+      ],
+      "e_invoicing": null,
+      "sources": [
+        "https://www.nbr.gov.bh/",
+        "https://www.vatcalc.com/bahrain/bahrain-doubles-vat-rate-to-10-january-2022/"
+      ]
+    },
+    {
+      "country": "Oman",
+      "iso2": "OM",
+      "currency": "OMR",
+      "tax_authority": "Oman Tax Authority",
+      "vat_in_force": true,
+      "vat_standard_rate": 5,
+      "vat_history": [
+        {
+          "rate": 5,
+          "from": "2021-04-16"
+        }
+      ],
+      "e_invoicing": null,
+      "sources": [
+        "https://tms.taxoman.gov.om/",
+        "https://www.vatcalc.com/oman/oman-vat-launch-16-april-2021/"
+      ]
+    },
+    {
+      "country": "Qatar",
+      "iso2": "QA",
+      "currency": "QAR",
+      "tax_authority": "General Tax Authority (GTA)",
+      "vat_in_force": false,
+      "vat_standard_rate": null,
+      "vat_history": [],
+      "e_invoicing": null,
+      "sources": [
+        "https://gta.gov.qa/",
+        "https://www.pwc.com/m1/en/services/tax/middle-east-tax-news-alerts/2026/gcc-indirect-tax-news-roundup-q3-2026.html"
+      ]
+    },
+    {
+      "country": "Kuwait",
+      "iso2": "KW",
+      "currency": "KWD",
+      "tax_authority": "Ministry of Finance",
+      "vat_in_force": false,
+      "vat_standard_rate": null,
+      "vat_history": [],
+      "e_invoicing": null,
+      "sources": [
+        "https://www.mof.gov.kw/",
+        "https://www.vatupdate.com/2026/07/24/kuwait-keeps-vat-off-the-table-no-adoption-in-the-2026-2030-fiscal-plan/"
+      ]
+    }
+  ],
+  "free_tools": {
+    "vat_calculator": "https://ifynx.com/vat-calculator/",
+    "vat_calculator_ar": "https://ifynx.com/ar/vat-calculator/",
+    "uae_e_invoicing_deadline_checker": "https://ifynx.com/uae-e-invoicing-deadline-checker/",
+    "simplified_tax_invoice_generator": "https://ifynx.com/free-simplified-tax-invoice-generator/"
+  }
+}
