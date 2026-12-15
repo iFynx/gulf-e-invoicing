@@ -9,3 +9,4 @@
 /.gitattributes     export-ignore
 /.gitignore         export-ignore
 /SECURITY.md        export-ignore
+/data               export-ignore

@@ -173,6 +173,10 @@ Try both engines in your browser, in English and Arabic:
 - 🇸🇦 ZATCA Phase 2 demo: <https://ifynx.com/zatca-e-invoicing-integration/>
 - 🇦🇪 UAE PINT AE demo: <https://ifynx.com/uae-e-invoicing-integration/>
 
+## GCC VAT and e-invoicing data
+
+[`data/gcc-vat-e-invoicing.json`](data) lists the standard VAT rate, VAT start dates and e-invoicing mandate dates for Saudi Arabia, the UAE, Bahrain, Oman, Qatar and Kuwait, each with sources (checked 15 Dec 2026). Free tools built on it by iFynx: [Gulf VAT calculator](https://ifynx.com/vat-calculator/) and [UAE e-invoicing deadline checker](https://ifynx.com/uae-e-invoicing-deadline-checker/).
+
 ## Contributing
 
 Issues and pull requests are welcome, especially: credit and debit notes, B2B clearance, zero-rated and exempt categories, more PINT AE rules in the browser checker, and test vectors from real ASP/ZATCA responses (with personal data removed). Please run `npm test` in the package you change.
@@ -223,6 +227,10 @@ composer require ifynx/gulf-e-invoicing              # PHP
 
 - 🇸🇦 تجربة الفوترة السعودية: <https://ifynx.com/ar/zatca-e-invoicing-integration/>
 - 🇦🇪 تجربة الفوترة الإماراتية: <https://ifynx.com/ar/uae-e-invoicing-integration/>
+
+### بيانات الضريبة والفوترة في الخليج
+
+ملف [`data/gcc-vat-e-invoicing.json`](data) يجمع نسبة ضريبة القيمة المضافة وتواريخ بدء الفوترة الإلكترونية في دول الخليج الست مع المصادر. أدوات مجانية من آيفينيكس مبنية عليه: [حاسبة ضريبة القيمة المضافة](https://ifynx.com/ar/vat-calculator/) و[أداة مواعيد الفوترة الإلكترونية في الإمارات](https://ifynx.com/ar/uae-e-invoicing-deadline-checker/).
 
 ### تحتاجها في مشروعك؟
 
